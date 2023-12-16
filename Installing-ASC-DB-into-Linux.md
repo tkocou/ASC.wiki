@@ -1,0 +1,1 @@
+Download the **install_ASC_Linux.sh** file into your home directory. Execute:  **_/bin/bash install_ASC_Linux.sh_**
