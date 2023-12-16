@@ -1,0 +1,1 @@
+For situations where accidental shutdowns or power loss during an update, ASC-DB remembers where it stopped in the database update. Simply restart ASC-DB and run the Import/Update routine. ASC-DB start the update at the point of interruption.
