@@ -1,0 +1,3 @@
+In the "**code**" page, click on the file name. When to hover over the file name, it will change color to indicate that it is a link. If you do not see the entire listing of the files, click on a button indicating  "Show more" _**or**_ Use the scroll button on the right side of the web-page to find the desired executable.
+
+On the next page after clicking on the file name, look to the right side and click on _**Download**_ button
