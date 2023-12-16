@@ -1,0 +1,1 @@
+Simply delete the ASC directory and it's contents, then the ASC-DB program itself and lastly (if you have it), the desktop shortcut / launcher.
