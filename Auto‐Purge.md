@@ -1,0 +1,1 @@
+As of release version 0.92, I've included an Auto-Purge function to the Update function. The Auto-Purge will remove VEs who have lost their VEC accreditation from the existing database.
